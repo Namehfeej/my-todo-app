@@ -1,0 +1,19 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+
+.todo-container {
+  background-color: #e9ecef;
+  min-height: 300px;
+  width: 600px;
+  border-radius: 20px;
+  padding: 25px;
+  margin: 10px;
+  justify-content: center;
+}
+
+
